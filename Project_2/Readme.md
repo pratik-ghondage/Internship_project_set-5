@@ -42,7 +42,7 @@ The primary objectives of this project are:
 
 
 
-![Architecture Diagram](./Images/architecture-diagram.png)
+![Architecture Diagram](./Images/Architecture-diagram.png)
 
 
 ---
